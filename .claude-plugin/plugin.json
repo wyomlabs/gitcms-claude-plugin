@@ -1,0 +1,8 @@
+{
+  "name": "gitcms",
+  "displayName": "GitCMS",
+  "version": "1.0.0",
+  "description": "Plan, write, review and publish content with GitCMS, the agent-first CMS for custom-coded and AI-built websites whose content lives as Markdown, MDX, JSON or YAML files in a GitHub repository.",
+  "author": { "name": "GitCMS", "url": "https://gitcms.dev" },
+  "license": "MIT"
+}
