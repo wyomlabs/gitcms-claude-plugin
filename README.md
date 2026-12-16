@@ -30,7 +30,7 @@ Some prompts to start with:
 
 - "Open example.com in GitCMS and draft a post about our spring release."
 - "Which content tasks are waiting for review?"
-- "Fix what the reviewer asked for on the pricing guide, then resubmit it."
+- "Fix what the reviewer asked for on the onboarding guide, then resubmit it."
 - "What should we update next, based on our search data?"
 - "Schedule the launch post for Monday at 9:00 Berlin time."
 - "Find a cover image for this post in our media library."
