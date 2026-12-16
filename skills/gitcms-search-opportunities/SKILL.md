@@ -44,7 +44,11 @@ For filters, periods and limits, run `gitcms search --help`.
 
 Give a short ranked list. For each item: the page or topic, the search, the numbers with their source and period, and the change you suggest. Ask which ones to go ahead with.
 
-For each one they pick, on a review site, run `gitcms task new <site path> "<title>" --brief "<search, numbers, period, intended change>"`. One task per page. Then draft it with the gitcms-content-workflow skill. A direct site has no tasks, so agree on the change and make it there.
+For each one they pick, on a review site, run `gitcms task new <site path> "<title>" --brief "<search, numbers, period, intended change>"`. One task per page. If they want it on the content calendar, set its target date with `gitcms task plan <task folder> <YYYY-MM-DD>`. Then draft it with the gitcms-content-workflow skill. A direct site has no tasks, so agree on the change and make it there.
+
+## 4. Check what it did
+
+Once a change has been live for about a month, run `gitcms search results <site or entry path>`. It compares the page's clicks in the 28 days after with the 28 before, next to how the rest of the site moved. If it is still measuring, say which day to ask again. This needs Google data; Bing has none.
 
 ## Read the numbers honestly
 
@@ -52,4 +56,5 @@ For each one they pick, on a review site, run `gitcms task new <site path> "<tit
 - The newest days aren't final. Don't call a drop on those days a decline.
 - Rare searches are left out, so rows add up to less than the totals.
 - Estimated clicks are estimates. Say so when you quote them.
+- Never promise rankings or traffic.
 - Results show what happened after a change, not because of it. Report losses as plainly as gains.

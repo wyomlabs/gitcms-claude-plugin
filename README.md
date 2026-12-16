@@ -1,18 +1,29 @@
 # GitCMS plugin for Claude
 
-GitCMS is the agent-first CMS for custom-coded and AI-built websites (Astro, Next.js, Hugo and similar) whose content lives as Markdown, MDX, JSON or YAML files in a GitHub repository. Content stays in your repository, and every published change is a commit.
+GitCMS is the agent-first CMS for growing custom-coded and AI-built websites. It gives your team, your clients, and AI agents one place to plan, edit, review, and publish website changes, guided by your own search data, while everything stays in your site's repository.
 
-This plugin connects Claude to GitCMS and teaches it your editorial workflow: pick up an idea, draft it, send it for review, and publish it once you agree.
+It works with sites built with Astro, Next.js, Hugo and similar, whose content lives as Markdown, MDX, JSON or YAML files in a GitHub repository. Every published change is a commit.
 
-## What it does
+## Grow the site you already have
 
-The plugin includes the GitCMS connector and four skills:
+Your search data already shows what to fix: pages that almost rank, titles few people click, posts losing traffic, and questions nothing on your site answers. With this plugin, Claude can take that from finding to published:
+
+1. **Find.** Claude reads your Google Search Console or Bing Webmaster Tools data in GitCMS and ranks the pages and topics worth working on.
+2. **Plan.** The ones you pick become content tasks, with the searches and numbers in the brief and a date on your content calendar.
+3. **Draft.** Claude writes the change, following your site's editorial rules and content structure.
+4. **Review.** Your team comments, asks for changes or approves, and Claude handles the feedback.
+5. **Publish.** You see exactly what would go live, then publish now or schedule it.
+6. **Measure.** Later, Claude compares each page's clicks before and after the change, and reports losses as plainly as gains.
+
+## What's included
+
+The GitCMS connector and four skills:
 
 | Skill | What Claude does with it |
 | --- | --- |
+| `gitcms-search-opportunities` | Finds queries that almost rank, low click-through, declining pages, pages competing for one search and missing topics, proposes content tasks, and checks how published changes did |
 | `gitcms-content-workflow` | Reads your site's guide and editorial rules, drafts inside a content task, checks the result, submits it for review and answers reviewers' comments |
 | `gitcms-publish-and-schedule` | Shows exactly what would go live, then publishes or schedules it after you confirm |
-| `gitcms-search-opportunities` | Uses Google Search Console or Bing Webmaster Tools data to find pages worth improving and topics worth writing, then proposes content tasks |
 | `gitcms-media` | Finds and previews images, and gives you a link to upload new ones |
 
 ## How to use it
@@ -28,14 +39,15 @@ In Claude Code, run `/mcp`, choose the GitCMS server and sign in. If you already
 
 Some prompts to start with:
 
-- "Open example.com in GitCMS and draft a post about our spring release."
-- "Which content tasks are waiting for review?"
+- "What should we write or update next on example.com, based on our search data?"
+- "Which pages almost rank on page one? Plan a refresh for the top three."
+- "Our blog is losing clicks. Find out which posts, and draft an update for the worst one."
+- "Did the changes we published last month help in search?"
+- "Draft a post about our spring release and send it for review."
 - "Fix what the reviewer asked for on the onboarding guide, then resubmit it."
-- "What should we update next, based on our search data?"
 - "Schedule the launch post for Monday at 9:00 Berlin time."
-- "Find a cover image for this post in our media library."
 
-Search prompts need Google Search Console or Bing Webmaster Tools connected in GitCMS.
+Search prompts need Google Search Console or Bing Webmaster Tools connected in GitCMS. Before-and-after results need Google Search Console.
 
 ## Good to know
 
