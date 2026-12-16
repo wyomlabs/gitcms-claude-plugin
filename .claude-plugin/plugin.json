@@ -1,7 +1,7 @@
 {
   "name": "gitcms",
   "displayName": "GitCMS",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "GitCMS is the agent-first CMS for growing custom-coded and AI-built websites: find what to write or fix next in your Google Search Console and Bing Webmaster Tools data, then draft, review, schedule and publish it as files in your own GitHub repository.",
   "author": { "name": "GitCMS", "url": "https://gitcms.dev" },
   "license": "MIT",

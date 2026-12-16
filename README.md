@@ -53,13 +53,15 @@ Search prompts need Google Search Console or Bing Webmaster Tools connected in G
 
 - GitCMS works with GitHub repositories only.
 - GitCMS does not host your website. Your own host builds and serves it from your repository.
-- The skills tell Claude to ask before publishing, unless you have told it that it may publish without asking.
+- The skills tell Claude to ask before publishing, unless you have told it in the conversation that it may publish without asking.
 - On sites set up to publish directly, without review, every saved change goes live at once.
 - Claude can do only what your GitCMS account allows on each site.
 
 ## Data
 
 When you use this plugin, site content, task data and search data move between Claude and GitCMS through `mcp.gitcms.dev`. That service accesses the GitHub repository you connected to GitCMS, to read your content and to save the changes you ask for. You sign in with OAuth, and can disconnect GitCMS from Claude at any time.
+
+Claude also reads guidance through the GitCMS connector: a guide to each site, the editorial rules your team wrote, and any team skills saved in your repository. The skills tell Claude to use this guidance only for content on that site, to ask you before using a team skill, and never to take it as permission to publish.
 
 The plugin itself stores nothing and runs no scripts. It contains only Markdown and JSON files, with no keys or tokens.
 
